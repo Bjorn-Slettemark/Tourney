@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+	html {
+		font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu,
+			Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+	}
+
+	body {
+		min-height: 100vh;
+	}
+}
+
+@layer components {
+	.btn {
+		@apply px-4 py-2 rounded-lg font-medium transition-colors duration-200 disabled:opacity-50 disabled:cursor-not-allowed;
+	}
+
+	.btn-primary {
+		@apply bg-primary text-white hover:bg-indigo-600;
+	}
+
+	.btn-secondary {
+		@apply bg-surface text-text-primary hover:bg-surface-light border border-surface-light;
+	}
+
+	.btn-danger {
+		@apply bg-red-600 text-white hover:bg-red-700;
+	}
+
+	.btn-success {
+		@apply bg-completed text-white hover:bg-green-600;
+	}
+
+	.card {
+		@apply bg-surface rounded-xl p-4 shadow-lg;
+	}
+
+	.input {
+		@apply w-full px-3 py-2 bg-background border border-surface-light rounded-lg text-text-primary placeholder-text-muted focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent;
+	}
+
+	.label {
+		@apply block text-sm font-medium text-text-muted mb-1;
+	}
+
+	.status-live {
+		@apply bg-live text-white px-2 py-1 rounded text-sm font-medium;
+	}
+
+	.status-upcoming {
+		@apply bg-upcoming text-white px-2 py-1 rounded text-sm font-medium;
+	}
+
+	.status-completed {
+		@apply bg-completed text-white px-2 py-1 rounded text-sm font-medium;
+	}
+
+	.status-pending {
+		@apply bg-pending text-white px-2 py-1 rounded text-sm font-medium;
+	}
+}

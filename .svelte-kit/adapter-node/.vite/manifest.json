@@ -1,0 +1,770 @@
+{
+  ".svelte-kit/generated/server/internal.js": {
+    "file": "internal.js",
+    "name": "internal",
+    "src": ".svelte-kit/generated/server/internal.js",
+    "isEntry": true,
+    "imports": [
+      "_internal.js",
+      "_environment.js"
+    ]
+  },
+  "_Button.js": {
+    "file": "chunks/Button.js",
+    "name": "Button",
+    "imports": [
+      "_index2.js"
+    ]
+  },
+  "_Card.js": {
+    "file": "chunks/Card.js",
+    "name": "Card",
+    "imports": [
+      "_index2.js"
+    ]
+  },
+  "_Input.js": {
+    "file": "chunks/Input.js",
+    "name": "Input",
+    "imports": [
+      "_index2.js",
+      "_context.js"
+    ]
+  },
+  "_Modal.js": {
+    "file": "chunks/Modal.js",
+    "name": "Modal",
+    "imports": [
+      "_index2.js",
+      "_context.js"
+    ]
+  },
+  "_Select.js": {
+    "file": "chunks/Select.js",
+    "name": "Select",
+    "imports": [
+      "_index2.js",
+      "_context.js"
+    ]
+  },
+  "_SingleElimBracket.D3t39nC9.css": {
+    "file": "_app/immutable/assets/SingleElimBracket.D3t39nC9.css",
+    "src": "_SingleElimBracket.D3t39nC9.css"
+  },
+  "_SingleElimBracket.js": {
+    "file": "chunks/SingleElimBracket.js",
+    "name": "SingleElimBracket",
+    "imports": [
+      "_index2.js",
+      "_context.js"
+    ],
+    "css": [
+      "_app/immutable/assets/SingleElimBracket.D3t39nC9.css"
+    ]
+  },
+  "_StatusBadge.js": {
+    "file": "chunks/StatusBadge.js",
+    "name": "StatusBadge",
+    "imports": [
+      "_index2.js",
+      "_context.js"
+    ]
+  },
+  "_auth.js": {
+    "file": "chunks/auth.js",
+    "name": "auth",
+    "imports": [
+      "_index3.js"
+    ]
+  },
+  "_client.js": {
+    "file": "chunks/client.js",
+    "name": "client",
+    "imports": [
+      "_exports.js",
+      "_utils.js",
+      "_index.js",
+      "_state.svelte.js"
+    ]
+  },
+  "_context.js": {
+    "file": "chunks/context.js",
+    "name": "context"
+  },
+  "_environment.js": {
+    "file": "chunks/environment.js",
+    "name": "environment"
+  },
+  "_exports.js": {
+    "file": "chunks/exports.js",
+    "name": "exports"
+  },
+  "_false.js": {
+    "file": "chunks/false.js",
+    "name": "false"
+  },
+  "_index.js": {
+    "file": "chunks/index.js",
+    "name": "index",
+    "imports": [
+      "_context.js"
+    ]
+  },
+  "_index2.js": {
+    "file": "chunks/index2.js",
+    "name": "index",
+    "imports": [
+      "_context.js",
+      "_false.js"
+    ]
+  },
+  "_index3.js": {
+    "file": "chunks/index3.js",
+    "name": "index"
+  },
+  "_internal.js": {
+    "file": "chunks/internal.js",
+    "name": "internal",
+    "imports": [
+      "_index2.js",
+      "_context.js",
+      "_environment.js"
+    ],
+    "dynamicImports": [
+      "src/hooks.server.ts"
+    ]
+  },
+  "_shared.js": {
+    "file": "chunks/shared.js",
+    "name": "shared",
+    "imports": [
+      "_utils.js"
+    ]
+  },
+  "_state.svelte.js": {
+    "file": "chunks/state.svelte.js",
+    "name": "state.svelte",
+    "imports": [
+      "_context.js"
+    ]
+  },
+  "_stores.js": {
+    "file": "chunks/stores.js",
+    "name": "stores",
+    "imports": [
+      "_context.js",
+      "_exports.js",
+      "_utils.js",
+      "_state.svelte.js"
+    ]
+  },
+  "_teams.js": {
+    "file": "chunks/teams.js",
+    "name": "teams",
+    "imports": [
+      "_index3.js"
+    ]
+  },
+  "_utils.js": {
+    "file": "chunks/utils.js",
+    "name": "utils"
+  },
+  "node_modules/@sveltejs/kit/src/runtime/app/server/remote/index.js": {
+    "file": "remote-entry.js",
+    "name": "remote-entry",
+    "src": "node_modules/@sveltejs/kit/src/runtime/app/server/remote/index.js",
+    "isEntry": true,
+    "imports": [
+      "_shared.js",
+      "_false.js",
+      "_environment.js"
+    ]
+  },
+  "node_modules/@sveltejs/kit/src/runtime/components/svelte-5/error.svelte": {
+    "file": "entries/fallbacks/error.svelte.js",
+    "name": "entries/fallbacks/error.svelte",
+    "src": "node_modules/@sveltejs/kit/src/runtime/components/svelte-5/error.svelte",
+    "isEntry": true,
+    "imports": [
+      "_context.js",
+      "_state.svelte.js",
+      "_client.js"
+    ]
+  },
+  "node_modules/@sveltejs/kit/src/runtime/server/index.js": {
+    "file": "index.js",
+    "name": "index",
+    "src": "node_modules/@sveltejs/kit/src/runtime/server/index.js",
+    "isEntry": true,
+    "imports": [
+      "_false.js",
+      "_environment.js",
+      "_shared.js",
+      "_exports.js",
+      "_utils.js",
+      "_index.js",
+      "_internal.js"
+    ]
+  },
+  "src/hooks.server.ts": {
+    "file": "entries/hooks.server.js",
+    "name": "entries/hooks.server",
+    "src": "src/hooks.server.ts",
+    "isEntry": true,
+    "isDynamicEntry": true,
+    "imports": [
+      "_auth.js"
+    ]
+  },
+  "src/routes/+layout.svelte": {
+    "file": "entries/pages/_layout.svelte.js",
+    "name": "entries/pages/_layout.svelte",
+    "src": "src/routes/+layout.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_stores.js",
+      "_context.js"
+    ],
+    "css": [
+      "_app/immutable/assets/_layout.CeE36A7X.css"
+    ]
+  },
+  "src/routes/+page.server.ts": {
+    "file": "entries/pages/_page.server.ts.js",
+    "name": "entries/pages/_page.server.ts",
+    "src": "src/routes/+page.server.ts",
+    "isEntry": true,
+    "imports": [
+      "_index3.js"
+    ]
+  },
+  "src/routes/+page.svelte": {
+    "file": "entries/pages/_page.svelte.js",
+    "name": "entries/pages/_page.svelte",
+    "src": "src/routes/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_Card.js",
+      "_StatusBadge.js",
+      "_Button.js",
+      "_context.js"
+    ]
+  },
+  "src/routes/admin/+layout.server.ts": {
+    "file": "entries/pages/admin/_layout.server.ts.js",
+    "name": "entries/pages/admin/_layout.server.ts",
+    "src": "src/routes/admin/+layout.server.ts",
+    "isEntry": true
+  },
+  "src/routes/admin/+layout.svelte": {
+    "file": "entries/pages/admin/_layout.svelte.js",
+    "name": "entries/pages/admin/_layout.svelte",
+    "src": "src/routes/admin/+layout.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_stores.js",
+      "_exports.js",
+      "_utils.js",
+      "_state.svelte.js",
+      "_context.js"
+    ]
+  },
+  "src/routes/admin/+page.server.ts": {
+    "file": "entries/pages/admin/_page.server.ts.js",
+    "name": "entries/pages/admin/_page.server.ts",
+    "src": "src/routes/admin/+page.server.ts",
+    "isEntry": true,
+    "imports": [
+      "_index3.js"
+    ]
+  },
+  "src/routes/admin/+page.svelte": {
+    "file": "entries/pages/admin/_page.svelte.js",
+    "name": "entries/pages/admin/_page.svelte",
+    "src": "src/routes/admin/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_Card.js",
+      "_StatusBadge.js",
+      "_context.js"
+    ]
+  },
+  "src/routes/admin/login/+page.svelte": {
+    "file": "entries/pages/admin/login/_page.svelte.js",
+    "name": "entries/pages/admin/login/_page.svelte",
+    "src": "src/routes/admin/login/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_exports.js",
+      "_utils.js",
+      "_context.js",
+      "_state.svelte.js",
+      "_Button.js",
+      "_Input.js",
+      "_Card.js"
+    ]
+  },
+  "src/routes/admin/players/+page.server.ts": {
+    "file": "entries/pages/admin/players/_page.server.ts.js",
+    "name": "entries/pages/admin/players/_page.server.ts",
+    "src": "src/routes/admin/players/+page.server.ts",
+    "isEntry": true,
+    "imports": [
+      "_index3.js"
+    ]
+  },
+  "src/routes/admin/players/+page.svelte": {
+    "file": "entries/pages/admin/players/_page.svelte.js",
+    "name": "entries/pages/admin/players/_page.svelte",
+    "src": "src/routes/admin/players/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_Card.js",
+      "_Input.js",
+      "_context.js"
+    ]
+  },
+  "src/routes/admin/stations/+page.server.ts": {
+    "file": "entries/pages/admin/stations/_page.server.ts.js",
+    "name": "entries/pages/admin/stations/_page.server.ts",
+    "src": "src/routes/admin/stations/+page.server.ts",
+    "isEntry": true,
+    "imports": [
+      "_index3.js"
+    ]
+  },
+  "src/routes/admin/stations/+page.svelte": {
+    "file": "entries/pages/admin/stations/_page.svelte.js",
+    "name": "entries/pages/admin/stations/_page.svelte",
+    "src": "src/routes/admin/stations/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_Card.js",
+      "_Button.js",
+      "_Input.js",
+      "_Modal.js",
+      "_context.js"
+    ]
+  },
+  "src/routes/admin/tournaments/+page.server.ts": {
+    "file": "entries/pages/admin/tournaments/_page.server.ts.js",
+    "name": "entries/pages/admin/tournaments/_page.server.ts",
+    "src": "src/routes/admin/tournaments/+page.server.ts",
+    "isEntry": true,
+    "imports": [
+      "_index3.js"
+    ]
+  },
+  "src/routes/admin/tournaments/+page.svelte": {
+    "file": "entries/pages/admin/tournaments/_page.svelte.js",
+    "name": "entries/pages/admin/tournaments/_page.svelte",
+    "src": "src/routes/admin/tournaments/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_Card.js",
+      "_Button.js",
+      "_StatusBadge.js",
+      "_context.js"
+    ]
+  },
+  "src/routes/admin/tournaments/[id]/+page.server.ts": {
+    "file": "entries/pages/admin/tournaments/_id_/_page.server.ts.js",
+    "name": "entries/pages/admin/tournaments/_id_/_page.server.ts",
+    "src": "src/routes/admin/tournaments/[id]/+page.server.ts",
+    "isEntry": true,
+    "imports": [
+      "_index3.js"
+    ]
+  },
+  "src/routes/admin/tournaments/[id]/+page.svelte": {
+    "file": "entries/pages/admin/tournaments/_id_/_page.svelte.js",
+    "name": "entries/pages/admin/tournaments/_id_/_page.svelte",
+    "src": "src/routes/admin/tournaments/[id]/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_client.js",
+      "_Card.js",
+      "_Button.js",
+      "_Input.js",
+      "_Select.js",
+      "_Modal.js",
+      "_StatusBadge.js",
+      "_context.js"
+    ]
+  },
+  "src/routes/admin/tournaments/[id]/bracket/+page.server.ts": {
+    "file": "entries/pages/admin/tournaments/_id_/bracket/_page.server.ts.js",
+    "name": "entries/pages/admin/tournaments/_id_/bracket/_page.server.ts",
+    "src": "src/routes/admin/tournaments/[id]/bracket/+page.server.ts",
+    "isEntry": true,
+    "imports": [
+      "_index3.js"
+    ]
+  },
+  "src/routes/admin/tournaments/[id]/bracket/+page.svelte": {
+    "file": "entries/pages/admin/tournaments/_id_/bracket/_page.svelte.js",
+    "name": "entries/pages/admin/tournaments/_id_/bracket/_page.svelte",
+    "src": "src/routes/admin/tournaments/[id]/bracket/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_Card.js",
+      "_Button.js",
+      "_StatusBadge.js",
+      "_SingleElimBracket.js",
+      "_Modal.js",
+      "_Select.js",
+      "_context.js"
+    ]
+  },
+  "src/routes/admin/tournaments/[id]/players/+page.server.ts": {
+    "file": "entries/pages/admin/tournaments/_id_/players/_page.server.ts.js",
+    "name": "entries/pages/admin/tournaments/_id_/players/_page.server.ts",
+    "src": "src/routes/admin/tournaments/[id]/players/+page.server.ts",
+    "isEntry": true,
+    "imports": [
+      "_index3.js"
+    ]
+  },
+  "src/routes/admin/tournaments/[id]/players/+page.svelte": {
+    "file": "entries/pages/admin/tournaments/_id_/players/_page.svelte.js",
+    "name": "entries/pages/admin/tournaments/_id_/players/_page.svelte",
+    "src": "src/routes/admin/tournaments/[id]/players/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_Card.js",
+      "_Button.js",
+      "_Input.js",
+      "_Modal.js",
+      "_context.js"
+    ]
+  },
+  "src/routes/admin/tournaments/new/+page.server.ts": {
+    "file": "entries/pages/admin/tournaments/new/_page.server.ts.js",
+    "name": "entries/pages/admin/tournaments/new/_page.server.ts",
+    "src": "src/routes/admin/tournaments/new/+page.server.ts",
+    "isEntry": true,
+    "imports": [
+      "_index3.js"
+    ]
+  },
+  "src/routes/admin/tournaments/new/+page.svelte": {
+    "file": "entries/pages/admin/tournaments/new/_page.svelte.js",
+    "name": "entries/pages/admin/tournaments/new/_page.svelte",
+    "src": "src/routes/admin/tournaments/new/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_exports.js",
+      "_utils.js",
+      "_context.js",
+      "_state.svelte.js",
+      "_Card.js",
+      "_Button.js",
+      "_Input.js",
+      "_Select.js"
+    ]
+  },
+  "src/routes/api/admin/login/+server.ts": {
+    "file": "entries/endpoints/api/admin/login/_server.ts.js",
+    "name": "entries/endpoints/api/admin/login/_server.ts",
+    "src": "src/routes/api/admin/login/+server.ts",
+    "isEntry": true,
+    "imports": [
+      "_auth.js"
+    ]
+  },
+  "src/routes/api/admin/logout/+server.ts": {
+    "file": "entries/endpoints/api/admin/logout/_server.ts.js",
+    "name": "entries/endpoints/api/admin/logout/_server.ts",
+    "src": "src/routes/api/admin/logout/+server.ts",
+    "isEntry": true,
+    "imports": [
+      "_auth.js"
+    ]
+  },
+  "src/routes/api/admin/matches/[id]/+server.ts": {
+    "file": "entries/endpoints/api/admin/matches/_id_/_server.ts.js",
+    "name": "entries/endpoints/api/admin/matches/_id_/_server.ts",
+    "src": "src/routes/api/admin/matches/[id]/+server.ts",
+    "isEntry": true,
+    "imports": [
+      "_index3.js",
+      "_auth.js"
+    ]
+  },
+  "src/routes/api/admin/tournaments/[id]/form-teams/+server.ts": {
+    "file": "entries/endpoints/api/admin/tournaments/_id_/form-teams/_server.ts.js",
+    "name": "entries/endpoints/api/admin/tournaments/_id_/form-teams/_server.ts",
+    "src": "src/routes/api/admin/tournaments/[id]/form-teams/+server.ts",
+    "isEntry": true,
+    "imports": [
+      "_index3.js",
+      "_teams.js",
+      "_auth.js"
+    ]
+  },
+  "src/routes/api/admin/tournaments/[id]/generate-bracket/+server.ts": {
+    "file": "entries/endpoints/api/admin/tournaments/_id_/generate-bracket/_server.ts.js",
+    "name": "entries/endpoints/api/admin/tournaments/_id_/generate-bracket/_server.ts",
+    "src": "src/routes/api/admin/tournaments/[id]/generate-bracket/+server.ts",
+    "isEntry": true,
+    "imports": [
+      "_index3.js",
+      "_teams.js",
+      "_auth.js"
+    ]
+  },
+  "src/routes/api/admin/tournaments/[id]/reset/+server.ts": {
+    "file": "entries/endpoints/api/admin/tournaments/_id_/reset/_server.ts.js",
+    "name": "entries/endpoints/api/admin/tournaments/_id_/reset/_server.ts",
+    "src": "src/routes/api/admin/tournaments/[id]/reset/+server.ts",
+    "isEntry": true,
+    "imports": [
+      "_index3.js",
+      "_auth.js"
+    ]
+  },
+  "src/routes/api/admin/tournaments/[id]/seeds/+server.ts": {
+    "file": "entries/endpoints/api/admin/tournaments/_id_/seeds/_server.ts.js",
+    "name": "entries/endpoints/api/admin/tournaments/_id_/seeds/_server.ts",
+    "src": "src/routes/api/admin/tournaments/[id]/seeds/+server.ts",
+    "isEntry": true,
+    "imports": [
+      "_index3.js",
+      "_auth.js"
+    ]
+  },
+  "src/routes/api/display/+server.ts": {
+    "file": "entries/endpoints/api/display/_server.ts.js",
+    "name": "entries/endpoints/api/display/_server.ts",
+    "src": "src/routes/api/display/+server.ts",
+    "isEntry": true,
+    "imports": [
+      "_index3.js"
+    ]
+  },
+  "src/routes/api/events/+server.ts": {
+    "file": "entries/endpoints/api/events/_server.ts.js",
+    "name": "entries/endpoints/api/events/_server.ts",
+    "src": "src/routes/api/events/+server.ts",
+    "isEntry": true,
+    "imports": [
+      "_index3.js"
+    ]
+  },
+  "src/routes/api/games/+server.ts": {
+    "file": "entries/endpoints/api/games/_server.ts.js",
+    "name": "entries/endpoints/api/games/_server.ts",
+    "src": "src/routes/api/games/+server.ts",
+    "isEntry": true,
+    "imports": [
+      "_index3.js"
+    ]
+  },
+  "src/routes/api/players/+server.ts": {
+    "file": "entries/endpoints/api/players/_server.ts.js",
+    "name": "entries/endpoints/api/players/_server.ts",
+    "src": "src/routes/api/players/+server.ts",
+    "isEntry": true,
+    "imports": [
+      "_index3.js"
+    ]
+  },
+  "src/routes/api/schedule/[nickname]/+server.ts": {
+    "file": "entries/endpoints/api/schedule/_nickname_/_server.ts.js",
+    "name": "entries/endpoints/api/schedule/_nickname_/_server.ts",
+    "src": "src/routes/api/schedule/[nickname]/+server.ts",
+    "isEntry": true,
+    "imports": [
+      "_index3.js"
+    ]
+  },
+  "src/routes/api/stations/+server.ts": {
+    "file": "entries/endpoints/api/stations/_server.ts.js",
+    "name": "entries/endpoints/api/stations/_server.ts",
+    "src": "src/routes/api/stations/+server.ts",
+    "isEntry": true,
+    "imports": [
+      "_index3.js",
+      "_auth.js"
+    ]
+  },
+  "src/routes/api/stations/[id]/+server.ts": {
+    "file": "entries/endpoints/api/stations/_id_/_server.ts.js",
+    "name": "entries/endpoints/api/stations/_id_/_server.ts",
+    "src": "src/routes/api/stations/[id]/+server.ts",
+    "isEntry": true,
+    "imports": [
+      "_index3.js",
+      "_auth.js"
+    ]
+  },
+  "src/routes/api/tournaments/+server.ts": {
+    "file": "entries/endpoints/api/tournaments/_server.ts.js",
+    "name": "entries/endpoints/api/tournaments/_server.ts",
+    "src": "src/routes/api/tournaments/+server.ts",
+    "isEntry": true,
+    "imports": [
+      "_index3.js",
+      "_auth.js"
+    ]
+  },
+  "src/routes/api/tournaments/[id]/+server.ts": {
+    "file": "entries/endpoints/api/tournaments/_id_/_server.ts.js",
+    "name": "entries/endpoints/api/tournaments/_id_/_server.ts",
+    "src": "src/routes/api/tournaments/[id]/+server.ts",
+    "isEntry": true,
+    "imports": [
+      "_index3.js",
+      "_auth.js"
+    ]
+  },
+  "src/routes/api/tournaments/[id]/matches/+server.ts": {
+    "file": "entries/endpoints/api/tournaments/_id_/matches/_server.ts.js",
+    "name": "entries/endpoints/api/tournaments/_id_/matches/_server.ts",
+    "src": "src/routes/api/tournaments/[id]/matches/+server.ts",
+    "isEntry": true,
+    "imports": [
+      "_index3.js"
+    ]
+  },
+  "src/routes/api/tournaments/[id]/signup/+server.ts": {
+    "file": "entries/endpoints/api/tournaments/_id_/signup/_server.ts.js",
+    "name": "entries/endpoints/api/tournaments/_id_/signup/_server.ts",
+    "src": "src/routes/api/tournaments/[id]/signup/+server.ts",
+    "isEntry": true,
+    "imports": [
+      "_index3.js"
+    ]
+  },
+  "src/routes/display/+page.server.ts": {
+    "file": "entries/pages/display/_page.server.ts.js",
+    "name": "entries/pages/display/_page.server.ts",
+    "src": "src/routes/display/+page.server.ts",
+    "isEntry": true,
+    "imports": [
+      "_index3.js"
+    ]
+  },
+  "src/routes/display/+page.svelte": {
+    "file": "entries/pages/display/_page.svelte.js",
+    "name": "entries/pages/display/_page.svelte",
+    "src": "src/routes/display/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_context.js",
+      "_SingleElimBracket.js",
+      "_StatusBadge.js"
+    ]
+  },
+  "src/routes/schedule/+page.svelte": {
+    "file": "entries/pages/schedule/_page.svelte.js",
+    "name": "entries/pages/schedule/_page.svelte",
+    "src": "src/routes/schedule/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_exports.js",
+      "_utils.js",
+      "_state.svelte.js",
+      "_Card.js",
+      "_Input.js",
+      "_Button.js"
+    ]
+  },
+  "src/routes/signup/+page.server.ts": {
+    "file": "entries/pages/signup/_page.server.ts.js",
+    "name": "entries/pages/signup/_page.server.ts",
+    "src": "src/routes/signup/+page.server.ts",
+    "isEntry": true,
+    "imports": [
+      "_index3.js"
+    ]
+  },
+  "src/routes/signup/+page.svelte": {
+    "file": "entries/pages/signup/_page.svelte.js",
+    "name": "entries/pages/signup/_page.svelte",
+    "src": "src/routes/signup/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_exports.js",
+      "_utils.js",
+      "_state.svelte.js",
+      "_Card.js",
+      "_Input.js",
+      "_Button.js",
+      "_StatusBadge.js",
+      "_context.js"
+    ]
+  },
+  "src/routes/signup/success/+page.svelte": {
+    "file": "entries/pages/signup/success/_page.svelte.js",
+    "name": "entries/pages/signup/success/_page.svelte",
+    "src": "src/routes/signup/success/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_Card.js",
+      "_Button.js",
+      "_StatusBadge.js",
+      "_stores.js",
+      "_context.js"
+    ]
+  },
+  "src/routes/tournaments/+page.server.ts": {
+    "file": "entries/pages/tournaments/_page.server.ts.js",
+    "name": "entries/pages/tournaments/_page.server.ts",
+    "src": "src/routes/tournaments/+page.server.ts",
+    "isEntry": true,
+    "imports": [
+      "_index3.js"
+    ]
+  },
+  "src/routes/tournaments/+page.svelte": {
+    "file": "entries/pages/tournaments/_page.svelte.js",
+    "name": "entries/pages/tournaments/_page.svelte",
+    "src": "src/routes/tournaments/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_Card.js",
+      "_StatusBadge.js",
+      "_context.js"
+    ]
+  },
+  "src/routes/tournaments/[id]/+page.server.ts": {
+    "file": "entries/pages/tournaments/_id_/_page.server.ts.js",
+    "name": "entries/pages/tournaments/_id_/_page.server.ts",
+    "src": "src/routes/tournaments/[id]/+page.server.ts",
+    "isEntry": true,
+    "imports": [
+      "_index3.js"
+    ]
+  },
+  "src/routes/tournaments/[id]/+page.svelte": {
+    "file": "entries/pages/tournaments/_id_/_page.svelte.js",
+    "name": "entries/pages/tournaments/_id_/_page.svelte",
+    "src": "src/routes/tournaments/[id]/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_Card.js",
+      "_StatusBadge.js",
+      "_SingleElimBracket.js",
+      "_context.js"
+    ]
+  }
+}

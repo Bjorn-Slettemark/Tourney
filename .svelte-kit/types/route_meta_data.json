@@ -1,0 +1,109 @@
+{
+	"/": [
+		"src/routes/+page.server.ts"
+	],
+	"/admin": [
+		"src/routes/admin/+page.server.ts",
+		"src/routes/admin/+layout.server.ts",
+		"src/routes/admin/+layout.server.ts"
+	],
+	"/admin/login": [
+		"src/routes/admin/+layout.server.ts"
+	],
+	"/admin/players": [
+		"src/routes/admin/players/+page.server.ts",
+		"src/routes/admin/+layout.server.ts"
+	],
+	"/admin/stations": [
+		"src/routes/admin/stations/+page.server.ts",
+		"src/routes/admin/+layout.server.ts"
+	],
+	"/admin/tournaments": [
+		"src/routes/admin/tournaments/+page.server.ts",
+		"src/routes/admin/+layout.server.ts"
+	],
+	"/admin/tournaments/new": [
+		"src/routes/admin/tournaments/new/+page.server.ts",
+		"src/routes/admin/+layout.server.ts"
+	],
+	"/admin/tournaments/[id]": [
+		"src/routes/admin/tournaments/[id]/+page.server.ts",
+		"src/routes/admin/+layout.server.ts"
+	],
+	"/admin/tournaments/[id]/bracket": [
+		"src/routes/admin/tournaments/[id]/bracket/+page.server.ts",
+		"src/routes/admin/+layout.server.ts"
+	],
+	"/admin/tournaments/[id]/players": [
+		"src/routes/admin/tournaments/[id]/players/+page.server.ts",
+		"src/routes/admin/+layout.server.ts"
+	],
+	"/api/admin/login": [
+		"src/routes/api/admin/login/+server.ts"
+	],
+	"/api/admin/logout": [
+		"src/routes/api/admin/logout/+server.ts"
+	],
+	"/api/admin/matches/[id]": [
+		"src/routes/api/admin/matches/[id]/+server.ts"
+	],
+	"/api/admin/tournaments/[id]/form-teams": [
+		"src/routes/api/admin/tournaments/[id]/form-teams/+server.ts"
+	],
+	"/api/admin/tournaments/[id]/generate-bracket": [
+		"src/routes/api/admin/tournaments/[id]/generate-bracket/+server.ts"
+	],
+	"/api/admin/tournaments/[id]/reset": [
+		"src/routes/api/admin/tournaments/[id]/reset/+server.ts"
+	],
+	"/api/admin/tournaments/[id]/seeds": [
+		"src/routes/api/admin/tournaments/[id]/seeds/+server.ts"
+	],
+	"/api/display": [
+		"src/routes/api/display/+server.ts"
+	],
+	"/api/events": [
+		"src/routes/api/events/+server.ts"
+	],
+	"/api/games": [
+		"src/routes/api/games/+server.ts"
+	],
+	"/api/players": [
+		"src/routes/api/players/+server.ts"
+	],
+	"/api/schedule/[nickname]": [
+		"src/routes/api/schedule/[nickname]/+server.ts"
+	],
+	"/api/stations": [
+		"src/routes/api/stations/+server.ts"
+	],
+	"/api/stations/[id]": [
+		"src/routes/api/stations/[id]/+server.ts"
+	],
+	"/api/tournaments": [
+		"src/routes/api/tournaments/+server.ts"
+	],
+	"/api/tournaments/[id]": [
+		"src/routes/api/tournaments/[id]/+server.ts"
+	],
+	"/api/tournaments/[id]/matches": [
+		"src/routes/api/tournaments/[id]/matches/+server.ts"
+	],
+	"/api/tournaments/[id]/signup": [
+		"src/routes/api/tournaments/[id]/signup/+server.ts"
+	],
+	"/display": [
+		"src/routes/display/+page.server.ts"
+	],
+	"/schedule": [],
+	"/signup": [
+		"src/routes/signup/+page.server.ts"
+	],
+	"/signup/success": [],
+	"/tournaments": [
+		"src/routes/tournaments/+page.server.ts"
+	],
+	"/tournaments/[id]": [
+		"src/routes/tournaments/[id]/+page.server.ts"
+	]
+}

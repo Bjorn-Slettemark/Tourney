@@ -1,0 +1,52 @@
+import { d as db } from "../../chunks/index3.js";
+const load = async () => {
+  const liveTournaments = db.prepare(
+    `
+		SELECT 
+			t.*,
+			g.name as game_name,
+			(SELECT COUNT(*) FROM tournament_players WHERE tournament_id = t.id) as player_count
+		FROM tournaments t
+		LEFT JOIN games g ON t.game_id = g.id
+		WHERE t.status = 'in_progress'
+		ORDER BY t.actual_start DESC
+	`
+  ).all();
+  const upcomingTournaments = db.prepare(
+    `
+		SELECT 
+			t.*,
+			g.name as game_name,
+			(SELECT COUNT(*) FROM tournament_players WHERE tournament_id = t.id) as player_count
+		FROM tournaments t
+		LEFT JOIN games g ON t.game_id = g.id
+		WHERE t.status = 'registration'
+		ORDER BY t.scheduled_start ASC
+	`
+  ).all();
+  const completedTournaments = db.prepare(
+    `
+		SELECT 
+			t.*,
+			g.name as game_name,
+			(SELECT COUNT(*) FROM tournament_players WHERE tournament_id = t.id) as player_count,
+			(SELECT tm.name FROM teams tm 
+			 JOIN matches m ON m.winner_id = tm.id 
+			 WHERE m.tournament_id = t.id AND m.next_match_id IS NULL 
+			 LIMIT 1) as winner_name
+		FROM tournaments t
+		LEFT JOIN games g ON t.game_id = g.id
+		WHERE t.status = 'completed'
+		ORDER BY t.completed_at DESC
+		LIMIT 6
+	`
+  ).all();
+  return {
+    liveTournaments,
+    upcomingTournaments,
+    completedTournaments
+  };
+};
+export {
+  load
+};
